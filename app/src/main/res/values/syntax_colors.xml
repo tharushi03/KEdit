@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vibrant Syntax Highlighting Colors -->
+    <color name="syntax_keyword">#FF6B6B</color>        <!-- Vibrant red for keywords -->
+    <color name="syntax_string">#4ECDC4</color>         <!-- Vibrant teal for strings -->
+    <color name="syntax_comment">#95E1D3</color>        <!-- Light mint for comments -->
+    <color name="syntax_number">#FFE66D</color>         <!-- Vibrant yellow for numbers -->
+    <color name="syntax_operator">#FF8B94</color>       <!-- Pink for operators -->
+    <color name="syntax_function">#A8E6CF</color>       <!-- Light green for functions -->
+    <color name="syntax_class">#C7CEEA</color>          <!-- Light purple for classes -->
+    <color name="syntax_attribute">#FFA07A</color>      <!-- Light salmon for attributes -->
+    <color name="syntax_tag">#DDA0DD</color>            <!-- Plum for tags -->
+    <color name="syntax_value">#98FB98</color>          <!-- Pale green for values -->
+</resources>

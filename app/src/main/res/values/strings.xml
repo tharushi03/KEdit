@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">KEdit</string>
+    <string name="enter_the_file_name">Enter the file name</string>
+    <string name="character_count">Character Count:</string>
+    <string name="word_count">Word Count:</string>
+    <string name="replace_all">Replace All</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<keywords>
+    <keyword>auto</keyword>
+    <keyword>break</keyword>
+    <keyword>case</keyword>
+    <keyword>char</keyword>
+    <keyword>const</keyword>
+    <keyword>continue</keyword>
+    <keyword>default</keyword>
+    <keyword>do</keyword>
+    <keyword>double</keyword>
+    <keyword>else</keyword>
+    <keyword>enum</keyword>
+    <keyword>extern</keyword>
+    <keyword>float</keyword>
+    <keyword>for</keyword>
+    <keyword>goto</keyword>
+    <keyword>if</keyword>
+    <keyword>inline</keyword>
+    <keyword>int</keyword>
+    <keyword>long</keyword>
+    <keyword>register</keyword>
+    <keyword>restrict</keyword>
+    <keyword>return</keyword>
+    <keyword>short</keyword>
+    <keyword>signed</keyword>
+    <keyword>sizeof</keyword>
+    <keyword>static</keyword>
+    <keyword>struct</keyword>
+    <keyword>switch</keyword>
+    <keyword>typedef</keyword>
+    <keyword>union</keyword>
+    <keyword>unsigned</keyword>
+    <keyword>void</keyword>
+    <keyword>volatile</keyword>
+    <keyword>while</keyword>
+</keywords>
